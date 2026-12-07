@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>How much was luck? NABC+ pairs events, Fall 2026 NABC</title>
+<style>
+:root {
+  --bg: #f8f7f3; --surface: #ffffff; --ink: #1c2228; --ink2: #56616c; --ink3: #8b949d;
+  --rule: #e2dfd6; --pos: #2f6fb0;
+}
+@media (prefers-color-scheme: dark) {
+  :root { --bg: #15181b; --surface: #1d2125; --ink: #e9e7e2; --ink2: #aab1b8; --ink3: #7c858e; --rule: #343a40; --pos: #6ea8e2; }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 860px; margin: 0 auto; padding: 40px 20px 64px; }
+h1 { font-size: 30px; line-height: 1.15; margin: 0 0 6px; letter-spacing: -0.01em; }
+.sub { color: var(--ink2); margin: 0 0 22px; }
+p { max-width: 62em; }
+.events { list-style: none; padding: 0; margin: 24px 0; display: grid; gap: 12px; }
+.events a { display: block; text-decoration: none; color: inherit; background: var(--surface); border: 1px solid var(--rule);
+  border-radius: 8px; padding: 14px 18px; }
+.events a:hover { border-color: var(--pos); }
+.events a:focus-visible { outline: 2px solid var(--pos); outline-offset: 2px; }
+.events h2 { font-size: 18px; margin: 0 0 2px; }
+.events a:hover h2 { color: var(--pos); }
+.events .meta { color: var(--ink2); font-size: 13.5px; font-variant-numeric: tabular-nums; }
+.note { color: var(--ink2); font-size: 13.5px; }
+footer { margin-top: 36px; color: var(--ink3); font-size: 12.5px; }
+</style>
+</head>
+<body>
+<main>
+  <h1>How much was luck?</h1>
+  <p class="sub">NABC+ pairs events at the Fall 2026 NABC, San Diego</p>
+  <p>For every pair in each event, how many matchpoints came from two kinds of luck, each measured against the
+  rest of the pairs sitting the same direction:</p>
+  <p><b>Contract choice</b>: the opponents’ strain and level on boards a pair defended, compared with what the rest of the
+  field bid. <b>Opponent strength</b>: how strong the pairs they drew were, compared with the pairs the rest of their
+  direction drew on the same boards.</p>
+  <p>Each event page opens on the whole field: standings with and without luck, sortable by any column. Pick a pair to
+  see their boards one by one.</p>
+  <ul class="events">
+    <li><a href="nail/"><h2>Nail Life Master Pairs</h2>
+      <span class="meta">November 27–28 · qualifying and final · 194 pairs, 104 in the final</span></a></li>
+    <li><a href="blueribbon/"><h2>Kaplan Blue Ribbon Pairs</h2>
+      <span class="meta">December 1–3 · qualifying, semifinal and final · 272 pairs, 156 in the semifinal, 78 in the final</span></a></li>
+    <li><a href="whitehead/"><h2>Whitehead Women’s Pairs</h2>
+      <span class="meta">December 1–2 · qualifying and final · 92 pairs, 52 in the final</span></a></li>
+    <li><a href="mixed/"><h2>Mixed Pairs</h2>
+      <span class="meta">December 3–4 · qualifying and final · 234 pairs, 130 in the final</span></a></li>
+  </ul>
+  <p class="note">An unofficial analysis by a player, not affiliated with the ACBL. Results come from the public board details and recaps on
+  ACBL Live. The first final session of the Whitehead had no hand records posted, so its deals are missing; its luck
+  figures come from the results alone. How the luck is worked out is at the foot of each event page.</p>
+  <footer>Each page is a single file with its data built in.</footer>
+</main>
+</body>
+</html>
